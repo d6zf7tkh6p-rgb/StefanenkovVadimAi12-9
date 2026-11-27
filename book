@@ -1,0 +1,69 @@
+books = []
+def add():
+        name = input("Название книги: ").strip()
+        if name:
+                books.append(name)
+def show():
+        if not books:
+                print("Дневник пуст")
+        else:
+                for i in range(len(books)):
+                        print(i + 1, books[i])
+def last():
+        if not books:
+                print("Дневник пуст")
+        else:
+                for i in range(max(0, len(books) - 5), len(books)):
+                        print(i + 1, books[i])
+def change():
+        n = input("Номер книги: ")
+        if n.isdigit() and 1 <= int(n) <= len(books):
+                name = input("Новое название: ").strip()
+        if name:
+                books[int(n) - 1] = name
+        else:
+                print("Ошибка")
+def search():
+        word = input("Поиск: ")
+        found = False
+        for i in range(len(books)):
+                def search():
+                                word = input("Поиск: ")
+                                for i in range(len(books)):
+                                        if word in books[i]:
+                                                print(i + 1, books[i])
+                found = True
+        if not found:
+                print("Ничего не найдено")
+def stats():
+        if not books:
+                print("Дневник пуст")
+        else:
+                print("Всего книг:", len(books))
+                print("Первая:", books[0])
+                print("Последняя:", books[-1])
+while True:
+        print("1 - Добавить")
+        print("2 - Показать все")
+        print("3 - Последние 5")
+        print("4 - Изменить")
+        print("5 - Поиск")
+        print("6 - Статистика")
+        print("0 - Выход")
+        choice = input("Выбор: ")
+        if choice == "1":
+                add()
+        elif choice == "2":
+                show()
+        elif choice == "3":
+                last()
+        elif choice == "4":
+                change()
+        elif choice == "5":
+                search()
+        elif choice == "6":
+                stats()
+        elif choice == "0":
+                break
+        else:
+                print("Ошибка")

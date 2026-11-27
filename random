@@ -1,0 +1,22 @@
+import random
+damage = 0 
+while True:
+    a = random.randint(1, 20)
+    b = random.randint(1, 20)
+    print(a, b)
+    if a == 20 and b == 20:
+        print("Критический успех! Дракон повержен!")
+    elif a == 1 and b == 1:
+        print("Критический провал! Вы падаете в ловушку!")
+    elif a + b == 40 or a + b == 3:
+        print("Легендарный бросок!")
+    else:
+        print("Сумма:", a + b)
+        print("Урон:", (a + b) * 2)
+        damage = damage + (a + b) * 2
+    print("Общий урон:", damage)
+    x = input("Бросить еще? ")
+    if x == "нет":
+        print("Ты закончил эту игру")
+        break
+    print("Итоговый урон: ", damage)
