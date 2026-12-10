@@ -5,7 +5,7 @@ window = tk.Tk()
 window.title("Random project")
 window.geometry("800x600")
 window.resizable(False, False)
-window.configure(bg="black")
+window.configure(background="black")
 
 colors = ["black", "white", "blue", "red",
             "yellow", "green", "purple"]
@@ -16,14 +16,14 @@ def button_click():
 
 def reset():
     label.config(text="Нажми чтобы открыть еще раз")
-    window.configure(bg="black")
+    window.configure(background="black")
     print("Сброс выполнен")
 
 def randomizer():
     number = random.randint(1, 200)
     color = random.choice(colors)
     label.config(text=str(number))
-    window.configure(bg=color)
+    window.configure(background=color)
     print("Сгенерировано число:", number)
     print("Выбранный цвет:", color)
 
@@ -31,7 +31,7 @@ label = tk.Label(
     window,
     text="Нажми чтобы открыть",
     font=("Arial", 26),
-    bg="black",
+    background="black",
     fg="white")
 label.pack(expand=True)
 
