@@ -32,7 +32,7 @@ label = tk.Label(
     text="Нажми чтобы открыть",
     font=("Arial", 26),
     background="black",
-    fg="white")
+    foreground="white")
 label.pack(expand=True)
 
 button1 = tk.Button(
@@ -41,6 +41,7 @@ button1 = tk.Button(
     font=("Arial", 14),
     command=button_click)
 button1.pack(pady=10)
+
 button2 = tk.Button(
     window,
     text="Сброс",
