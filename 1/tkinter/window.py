@@ -22,7 +22,7 @@ def reset():
 def randomizer():
     number = random.randint(1, 200)
     color = random.choice(colors)
-    label.config(text=str(number))
+    label.config(text=(number))
     window.configure(background=color)
     print("Сгенерировано число:", number)
     print("Выбранный цвет:", color)
